@@ -62,7 +62,7 @@ The benchmark is open source: [github.com/[your-account]/tierbench]. Generate a 
 
 If you run finance at a distributor on Sage 200 Evolution or Syspro and want to know whether your top five rebate suppliers paid in full, I'm offering a free scan on one rebate year. It takes about an hour of your team's time, works under NDA, and no supplier is contacted.
 
-*[Name], Tierline. Information Science student at the University of Pretoria.*
+*Bongamandla Shabangu is building Tierline, a rebate recovery project. BIS (Information Science), University of Pretoria. [LinkedIn](https://www.linkedin.com/in/bongamandla-shabangu-03958b375/)*
 
 ---
 
